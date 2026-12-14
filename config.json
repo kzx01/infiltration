@@ -1,0 +1,10 @@
+{
+    "server": "192.168.1.50",
+    "port": 4444,
+    "keylog_interval": 60,
+    "screenshot_interval": 300,
+    "propagate": true,
+    "subnet": "192.168.1",
+    "host_id": "",
+    "known_hosts": []
+}
